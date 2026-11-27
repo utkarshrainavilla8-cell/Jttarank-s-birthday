@@ -989,7 +989,7 @@
     let activeScrollRaf = null;
     let tourCancelled = false;
 
-    function smoothScrollTo(targetEl, duration = 900) {
+    function smoothScrollTo(targetEl, duration = 400) {
       if (activeScrollRaf) cancelAnimationFrame(activeScrollRaf);
       const startY = window.scrollY;
       const targetY = targetEl.getBoundingClientRect().top + window.scrollY;
