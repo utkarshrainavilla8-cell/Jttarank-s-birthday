@@ -989,7 +989,7 @@
     let activeScrollRaf = null;
     let tourCancelled = false;
 
-    function smoothScrollTo(targetEl, duration = 2300) {
+    function smoothScrollTo(targetEl, duration = 1200) {
       if (activeScrollRaf) cancelAnimationFrame(activeScrollRaf);
       const startY = window.scrollY;
       const targetY = targetEl.getBoundingClientRect().top + window.scrollY;
@@ -1032,18 +1032,18 @@
       const t1 = setTimeout(() => {
         if (tourCancelled) return;
         tourTextEl.textContent = "Scrolling to the birthday invitation…";
-        smoothScrollTo(invitationEl, 1700);
+        smoothScrollTo(invitationEl, 1200);
       }, WAIT_ON_POLAROIDS_MS);
 
       const t2 = setTimeout(() => {
         if (tourCancelled) return;
         tourTextEl.textContent = "Scrolling to venue & Google Map…";
-        smoothScrollTo(venueEl, 1700);
-      }, WAIT_ON_POLAROIDS_MS + 1700 + WAIT_ON_INVITATION_MS);
+        smoothScrollTo(venueEl, 1200);
+      }, WAIT_ON_POLAROIDS_MS + 1200 + WAIT_ON_INVITATION_MS);
 
       const t3 = setTimeout(() => {
         tourStatusEl.classList.add("hidden");
-      }, WAIT_ON_POLAROIDS_MS + 1700 + WAIT_ON_INVITATION_MS + 2200);
+      }, WAIT_ON_POLAROIDS_MS + 1000 + WAIT_ON_INVITATION_MS + 1000);
 
       tourTimers.push(t1, t2, t3);
     }
