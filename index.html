@@ -785,7 +785,7 @@
         <p class="invite-body">
           Dear Family &amp; Friends,<br />
           Join us under warm lights on <strong>11th December</strong> as we celebrate
-          another wonderful year of <strong>Uttrank</strong>! Come share stories,
+          another wonderful year of <strong>Uttarank</strong>! Come share stories,
           joyful music, good food, and a slice of birthday cake together at home.
           Your presence is the finest gift of all.
         </p>
@@ -1032,18 +1032,18 @@
       const t1 = setTimeout(() => {
         if (tourCancelled) return;
         tourTextEl.textContent = "Scrolling to the birthday invitation…";
-        smoothScrollTo(invitationEl, 1200);
+        smoothScrollTo(invitationEl, 900);
       }, WAIT_ON_POLAROIDS_MS);
 
       const t2 = setTimeout(() => {
         if (tourCancelled) return;
         tourTextEl.textContent = "Scrolling to venue & Google Map…";
-        smoothScrollTo(venueEl, 1200);
-      }, WAIT_ON_POLAROIDS_MS + 1200 + WAIT_ON_INVITATION_MS);
+        smoothScrollTo(venueEl, 900);
+      }, WAIT_ON_POLAROIDS_MS + 900 + WAIT_ON_INVITATION_MS);
 
       const t3 = setTimeout(() => {
         tourStatusEl.classList.add("hidden");
-      }, WAIT_ON_POLAROIDS_MS + 1000 + WAIT_ON_INVITATION_MS + 1000);
+      }, WAIT_ON_POLAROIDS_MS + 900 + WAIT_ON_INVITATION_MS + 900);
 
       tourTimers.push(t1, t2, t3);
     }
@@ -1062,7 +1062,7 @@
 
     replayTourBtn.addEventListener("click", () => {
       window.scrollTo({ top: 0, behavior: "smooth" });
-      setTimeout(startAutoTour, 700);
+      setTimeout(startAutoTour, 400);
     });
 
     window.addEventListener("load", () => startAutoTour());
